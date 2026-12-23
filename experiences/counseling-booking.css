@@ -1,0 +1,115 @@
+/* 專案詳情頁；以 site-counseling 限定範圍，保留 About 與其他作品樣式。 */
+body.site-counseling { --counseling-accent: #795779; --counseling-soft: #f1ebf2; --counseling-line: #ddd5df; }
+body.site-counseling .counseling-main { padding-bottom: 48px; overflow-wrap: anywhere; }
+body.site-counseling .counseling-breadcrumb { display: flex; flex-wrap: wrap; align-items: center; gap: 11px; margin-top: 32px; color: var(--about-muted); font-size: 14px; }
+body.site-counseling .counseling-breadcrumb a { text-decoration: underline; text-underline-offset: 5px; text-decoration-color: #bbc5b1; }
+body.site-counseling .counseling-hero { display: grid; grid-template-columns: minmax(0, 1fr) 205px; gap: 58px; align-items: center; padding: 41px 0 34px; }
+body.site-counseling .counseling-hero > div { min-width: 0; }
+body.site-counseling .counseling-hero .eyebrow { color: var(--counseling-accent); }
+body.site-counseling .counseling-hero h1 { margin: 15px 0 12px; font-size: clamp(37px, 4.3vw, 55px); line-height: 1.4; letter-spacing: -.035em; }
+body.site-counseling .counseling-subtitle { font-size: 23px; line-height: 1.6; font-weight: 600; color: var(--counseling-accent); }
+body.site-counseling .counseling-lead { max-width: 690px; margin-top: 17px; color: var(--about-muted); font-size: 17px; line-height: 1.95; }
+body.site-counseling .counseling-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 25px; }
+body.site-counseling .counseling-main .button { border: 1px solid transparent; }
+body.site-counseling .counseling-main .counseling-button-secondary { border-color: #c6b7ca; background: #fff; color: var(--counseling-accent); }
+body.site-counseling .counseling-main .counseling-button-secondary:hover { background: var(--counseling-soft); }
+body.site-counseling .counseling-note { padding-left: 28px; border-left: 1px solid var(--counseling-line); }
+body.site-counseling .counseling-note-symbol { display: grid; place-items: center; width: 52px; height: 52px; margin-bottom: 15px; border-radius: 50%; background: #eadcea; color: var(--counseling-accent); font-size: 30px; }
+body.site-counseling .counseling-note p { font-size: 18px; font-weight: 600; line-height: 1.9; }
+body.site-counseling .counseling-note > span:last-child { display: block; margin-top: 11px; color: var(--about-muted); font-size: 13px; }
+body.site-counseling .counseling-facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; margin: 0; padding: 25px 0; border-block: 1px solid var(--about-line); }
+body.site-counseling .counseling-facts > div { min-width: 0; padding-right: 20px; border-right: 1px solid var(--about-line); }
+body.site-counseling .counseling-facts > div:last-child { padding-right: 0; border: 0; }
+body.site-counseling .counseling-facts dt { margin-bottom: 5px; color: var(--about-muted); font-size: 14px; }
+body.site-counseling .counseling-facts dd { margin: 0; font-size: 15px; font-weight: 600; }
+body.site-counseling .counseling-section { padding-top: 44px; }
+body.site-counseling .counseling-section-heading { display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; margin-bottom: 24px; }
+body.site-counseling .counseling-section-heading .eyebrow { color: var(--counseling-accent); }
+body.site-counseling .counseling-section-heading h2 { margin-top: 7px; }
+body.site-counseling .counseling-section-heading > p { color: var(--about-muted); font-size: 14px; }
+body.site-counseling .counseling-desktop { overflow: hidden; border: 1px solid var(--counseling-line); border-radius: 16px; background: var(--counseling-soft); }
+body.site-counseling .counseling-desktop > a { display: block; padding: 10px; }
+body.site-counseling .counseling-desktop img { display: block; width: 100%; height: auto; border: 1px solid #e4dce7; border-radius: 8px; }
+body.site-counseling .counseling-desktop figcaption { padding: 18px 23px 22px; }
+body.site-counseling .counseling-desktop figcaption > span { font-size: 15px; color: #5d4364; font-weight: 600; }
+body.site-counseling .counseling-desktop figcaption p { margin-top: 5px; color: var(--about-muted); font-size: 14px; }
+body.site-counseling .counseling-desktop figcaption a { color: var(--counseling-accent); text-decoration: underline; text-underline-offset: 4px; }
+body.site-counseling .counseling-flow { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0; margin: 24px 0 0; padding: 0; list-style: none; }
+body.site-counseling .counseling-flow li { padding: 6px 25px; border-right: 1px solid var(--counseling-line); }
+body.site-counseling .counseling-flow li:first-child { padding-left: 0; }
+body.site-counseling .counseling-flow li:last-child { padding-right: 0; border: 0; }
+body.site-counseling .counseling-flow li > span { font-size: 16px; font-weight: 600; color: var(--counseling-accent); }
+body.site-counseling .counseling-flow p { margin-top: 6px; color: var(--about-muted); font-size: 14px; line-height: 1.85; }
+body.site-counseling .counseling-mobile-section { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 70px; align-items: center; margin-top: 45px; padding-top: 42px; border-top: 1px solid var(--about-line); }
+body.site-counseling .counseling-feature-copy > .eyebrow { color: var(--counseling-accent); }
+body.site-counseling .counseling-feature-copy > h2 { margin-top: 7px; margin-bottom: 24px; }
+body.site-counseling .counseling-feature + .counseling-feature { margin-top: 24px; padding-top: 22px; border-top: 1px solid var(--about-line); }
+body.site-counseling .counseling-feature h3 { font-size: 19px; }
+body.site-counseling .counseling-feature p { margin-top: 9px; font-size: 16px; line-height: 1.9; color: var(--about-muted); }
+body.site-counseling .counseling-mobile { text-align: center; }
+body.site-counseling .counseling-mobile > a { display: block; max-width: 260px; margin: auto; padding: 7px; border: 1px solid var(--counseling-line); border-radius: 19px; background: #ece6ef; }
+body.site-counseling .counseling-mobile img { display: block; width: 100%; height: auto; border-radius: 12px; }
+body.site-counseling .counseling-mobile figcaption { margin-top: 13px; color: var(--about-muted); font-size: 13px; }
+body.site-counseling .counseling-role { display: grid; grid-template-columns: 235px minmax(0, 1fr); align-items: center; gap: 35px; margin-top: 42px; padding: 28px 32px; border: 1px solid var(--counseling-line); border-radius: 14px; background: var(--counseling-soft); }
+body.site-counseling .counseling-role .eyebrow { color: var(--counseling-accent); }
+body.site-counseling .counseling-role h2 { margin-top: 6px; }
+body.site-counseling .counseling-role > p { font-size: 17px; line-height: 1.95; }
+body.site-counseling .counseling-designs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+body.site-counseling .counseling-designs article { min-width: 0; padding: 23px; border: 1px solid var(--about-line); border-radius: 12px; background: #fff; }
+body.site-counseling .counseling-designs h3 { font-size: 19px; line-height: 1.65; }
+body.site-counseling .counseling-designs p { margin-top: 10px; color: var(--about-muted); font-size: 15px; line-height: 1.9; }
+body.site-counseling .counseling-stack { display: flex; flex-wrap: wrap; gap: 8px; margin: 22px 0 0; padding: 0; list-style: none; }
+body.site-counseling .counseling-stack li { padding: 4px 11px; border: 1px solid #d7dfce; border-radius: 6px; background: #eef2e9; color: #4d5e42; font-size: 14px; }
+body.site-counseling .counseling-limits { margin-top: 30px; padding: 24px 28px; border-left: 3px solid #a291a7; background: #efeee9; }
+body.site-counseling .counseling-limits h2 { margin-bottom: 9px; font-size: 19px; }
+body.site-counseling .counseling-limits p { color: var(--about-muted); font-size: 15px; line-height: 1.9; }
+body.site-counseling .counseling-end { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px; padding-top: 30px; }
+body.site-counseling .counseling-main a:focus-visible { outline: 3px solid #806388; outline-offset: 5px; }
+body.site-counseling .counseling-desktop > a:focus-visible, body.site-counseling .counseling-mobile > a:focus-visible { outline-offset: -5px; }
+@media (max-width: 900px) {
+  body.site-counseling .counseling-hero { grid-template-columns: minmax(0, 1fr) 165px; gap: 30px; }
+  body.site-counseling .counseling-note { padding-left: 22px; }
+  body.site-counseling .counseling-note p { font-size: 16px; }
+  body.site-counseling .counseling-section-heading { align-items: flex-start; flex-direction: column; gap: 9px; }
+  body.site-counseling .counseling-mobile-section { grid-template-columns: minmax(0, 1fr) 255px; gap: 35px; }
+  body.site-counseling .counseling-designs { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  body.site-counseling .counseling-designs article { padding: 22px 25px; }
+  body.site-counseling .counseling-role { grid-template-columns: 190px minmax(0, 1fr); gap: 25px; }
+}
+@media (max-width: 700px) {
+  body.site-counseling .counseling-main { padding-bottom: 35px; }
+  body.site-counseling .counseling-breadcrumb { margin-top: 23px; gap: 8px; font-size: 13px; }
+  body.site-counseling .counseling-hero { grid-template-columns: minmax(0, 1fr); padding: 28px 0; }
+  body.site-counseling .counseling-hero h1 { margin-top: 12px; font-size: clamp(32px, 7.3vw, 42px); }
+  body.site-counseling .counseling-subtitle { font-size: 20px; }
+  body.site-counseling .counseling-lead { font-size: 16px; }
+  body.site-counseling .counseling-note { display: none; }
+  body.site-counseling .counseling-actions { margin-top: 22px; gap: 10px; }
+  body.site-counseling .counseling-main .button { padding: 10px 17px; font-size: 14px; }
+  body.site-counseling .counseling-facts { grid-template-columns: minmax(0, 1fr); gap: 0; padding: 5px 0; }
+  body.site-counseling .counseling-facts > div { display: grid; grid-template-columns: 90px minmax(0, 1fr); gap: 12px; padding: 14px 0; border-right: 0; border-bottom: 1px solid var(--about-line); }
+  body.site-counseling .counseling-facts > div:last-child { padding-bottom: 14px; }
+  body.site-counseling .counseling-facts dt { margin: 0; }
+  body.site-counseling .counseling-facts dd { font-size: 14px; }
+  body.site-counseling .counseling-section { padding-top: 34px; }
+  body.site-counseling .counseling-section-heading { margin-bottom: 20px; }
+  body.site-counseling .counseling-section-heading h2 { font-size: 25px; }
+  body.site-counseling .counseling-desktop > a { padding: 6px; }
+  body.site-counseling .counseling-desktop figcaption { padding: 15px 19px 19px; }
+  body.site-counseling .counseling-flow { grid-template-columns: minmax(0, 1fr); margin-top: 20px; }
+  body.site-counseling .counseling-flow li, body.site-counseling .counseling-flow li:first-child, body.site-counseling .counseling-flow li:last-child { display: grid; grid-template-columns: 86px minmax(0, 1fr); gap: 13px; padding: 15px 0; border-right: 0; border-bottom: 1px solid var(--counseling-line); }
+  body.site-counseling .counseling-flow li:last-child { border: 0; }
+  body.site-counseling .counseling-flow p { margin-top: 0; }
+  body.site-counseling .counseling-mobile-section { grid-template-columns: minmax(0, 1fr); gap: 27px; margin-top: 28px; padding-top: 30px; }
+  body.site-counseling .counseling-feature-copy > h2 { font-size: 25px; }
+  body.site-counseling .counseling-feature p { font-size: 15px; }
+  body.site-counseling .counseling-mobile > a { max-width: 245px; }
+  body.site-counseling .counseling-role { grid-template-columns: minmax(0, 1fr); gap: 14px; padding: 24px; margin-top: 30px; }
+  body.site-counseling .counseling-role > p { font-size: 16px; }
+  body.site-counseling .counseling-role h2 { font-size: 25px; }
+  body.site-counseling .counseling-stack { gap: 7px; }
+  body.site-counseling .counseling-stack li { padding: 4px 9px; }
+  body.site-counseling .counseling-limits { padding: 21px; margin-top: 25px; }
+  body.site-counseling .counseling-limits p { font-size: 14px; }
+  body.site-counseling .counseling-end { align-items: flex-start; flex-direction: column; gap: 18px; }
+}

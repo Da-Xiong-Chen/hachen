@@ -1,0 +1,161 @@
+/* 本頁樣式均限制在 site-baseball，沿用 About 的色彩與共用導覽。 */
+body.site-baseball { --baseball-soft: #eaf0e2; --baseball-deep: #2c3d27; --baseball-line: #d7dfcf; }
+body.site-baseball .baseball-main { padding-bottom: 48px; overflow-wrap: anywhere; }
+body.site-baseball .baseball-breadcrumb { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; margin-top: 32px; font-size: 14px; color: var(--about-muted); }
+body.site-baseball .baseball-breadcrumb a { text-decoration: underline; text-decoration-color: #bbc6b0; text-underline-offset: 5px; }
+body.site-baseball .baseball-breadcrumb > span[aria-hidden] { color: #9da993; }
+body.site-baseball .baseball-hero { display: grid; grid-template-columns: minmax(0, 1fr) 215px; gap: 56px; align-items: center; padding: 41px 0 36px; }
+body.site-baseball .baseball-hero-copy { min-width: 0; }
+body.site-baseball .baseball-hero h1 { margin: 15px 0 22px; font-size: clamp(38px, 4.3vw, 55px); font-weight: 700; line-height: 1.42; letter-spacing: -.035em; }
+body.site-baseball .baseball-hero h1 > span { color: var(--about-green); }
+body.site-baseball .baseball-lead { max-width: 690px; color: var(--about-muted); font-size: 17px; line-height: 1.95; }
+body.site-baseball .baseball-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 27px; }
+body.site-baseball .baseball-main .button { border: 1px solid transparent; font-size: 15px; }
+body.site-baseball .baseball-main .baseball-button-secondary { border-color: #b8c4ac; background: #fff; color: var(--about-ink); }
+body.site-baseball .baseball-main .baseball-button-secondary:hover { border-color: var(--about-green); background: #edf2e7; }
+body.site-baseball .baseball-hero-note { align-self: stretch; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; padding-left: 34px; border-left: 1px solid var(--baseball-line); }
+body.site-baseball .baseball-hero-note svg { width: 82px; height: 82px; margin-bottom: 20px; stroke: #789168; stroke-width: 1.3; stroke-linecap: round; }
+body.site-baseball .baseball-hero-note p { font-size: 19px; font-weight: 600; line-height: 1.85; color: var(--baseball-deep); }
+body.site-baseball .baseball-hero-note > span { margin-top: 12px; color: var(--about-muted); font-size: 13px; }
+body.site-baseball .baseball-facts { display: grid; grid-template-columns: 1.2fr .85fr 1.1fr; gap: 28px; margin: 0 0 32px; padding: 26px 0; border-block: 1px solid var(--baseball-line); }
+body.site-baseball .baseball-facts > div { min-width: 0; padding-right: 20px; border-right: 1px solid var(--baseball-line); }
+body.site-baseball .baseball-facts > div:last-child { border-right: 0; padding-right: 0; }
+body.site-baseball .baseball-facts dt { margin-bottom: 7px; color: var(--about-muted); font-size: 14px; }
+body.site-baseball .baseball-facts dd { margin: 0; font-size: 16px; line-height: 1.8; font-weight: 600; }
+body.site-baseball .baseball-fact-detail { display: block; margin-top: 5px; color: var(--about-muted); font-size: 14px; font-weight: 400; }
+body.site-baseball .baseball-participation { display: inline-block; margin-left: 9px; padding: 0 8px; border: 1px solid #b6c4a8; border-radius: 5px; color: var(--about-green); font-size: 12px; font-weight: 600; vertical-align: 2px; }
+body.site-baseball .baseball-hero-shot { overflow: hidden; border: 1px solid var(--baseball-line); border-radius: 18px; background: #e9eee4; }
+body.site-baseball .baseball-hero-shot > a { display: block; padding: 12px; }
+body.site-baseball .baseball-hero-shot img { display: block; width: 100%; height: auto; border: 1px solid #d4dccc; border-radius: 10px; }
+body.site-baseball .baseball-hero-shot figcaption { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 24px; padding: 19px 25px 23px; }
+body.site-baseball .baseball-hero-shot figcaption > span { font-size: 15px; font-weight: 650; color: var(--baseball-deep); }
+body.site-baseball .baseball-hero-shot figcaption p { color: var(--about-muted); font-size: 14px; line-height: 1.85; }
+body.site-baseball .baseball-section { padding-top: 54px; }
+body.site-baseball .baseball-section-heading { display: flex; align-items: flex-end; justify-content: space-between; gap: 24px; margin-bottom: 24px; }
+body.site-baseball .baseball-section-heading h2 { margin-top: 8px; }
+body.site-baseball .baseball-section-heading > p { max-width: 285px; font-size: 14px; color: var(--about-muted); }
+body.site-baseball .baseball-features { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+body.site-baseball .baseball-features article { min-width: 0; padding: 27px 28px; border: 1px solid var(--baseball-line); border-radius: 14px; background: #fff; }
+body.site-baseball .baseball-feature-tag { display: inline-block; margin-bottom: 13px; color: var(--about-green); font-size: 14px; font-weight: 600; }
+body.site-baseball .baseball-features h3 { font-size: 21px; }
+body.site-baseball .baseball-features p { margin-top: 11px; color: var(--about-muted); font-size: 16px; line-height: 1.85; }
+body.site-baseball .baseball-role { display: grid; grid-template-columns: 235px minmax(0, 1fr); gap: 38px; padding: 31px 34px; margin-top: 28px; border: 1px solid #d3dec7; border-radius: 15px; background: var(--baseball-soft); }
+body.site-baseball .baseball-role h2 { margin-top: 6px; }
+body.site-baseball .baseball-role > div { min-width: 0; }
+body.site-baseball .baseball-role > div > p:not(.eyebrow) { font-size: 17px; line-height: 1.95; }
+body.site-baseball .baseball-role .baseball-role-detail { margin-top: 12px; font-size: 15px; color: var(--about-muted); }
+body.site-baseball .baseball-method { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0; list-style: none; padding: 0; margin: 0; border-block: 1px solid var(--baseball-line); }
+body.site-baseball .baseball-method li { min-width: 0; padding: 26px 26px 27px; border-right: 1px solid var(--baseball-line); }
+body.site-baseball .baseball-method li:first-child { padding-left: 0; }
+body.site-baseball .baseball-method li:last-child { padding-right: 0; border-right: 0; }
+body.site-baseball .baseball-method li > span { display: block; margin-bottom: 10px; color: var(--about-green); font-size: 14px; font-weight: 600; }
+body.site-baseball .baseball-method h3 { font-size: 20px; }
+body.site-baseball .baseball-method p { margin-top: 10px; color: var(--about-muted); font-size: 15px; line-height: 1.9; }
+body.site-baseball .baseball-stack-wrap { padding: 27px 0; }
+body.site-baseball .baseball-stack-wrap > h3 { font-size: 17px; margin-bottom: 13px; }
+body.site-baseball .baseball-stack { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; margin: 0 0 14px; padding: 0; }
+body.site-baseball .baseball-stack li { padding: 4px 11px; border: 1px solid #d4ddca; border-radius: 6px; background: #eef2e8; color: #4c5c41; font-size: 14px; }
+body.site-baseball .baseball-stack-wrap > p { max-width: 880px; color: var(--about-muted); font-size: 14px; line-height: 1.9; }
+body.site-baseball .baseball-limits { padding: 24px 28px; border: 1px solid var(--baseball-line); border-left: 4px solid #7d946a; border-radius: 0 12px 12px 0; background: #f0f2eb; }
+body.site-baseball .baseball-limits h3 { margin-bottom: 10px; font-size: 18px; }
+body.site-baseball .baseball-limits ul { display: grid; gap: 7px; margin: 0; padding-left: 19px; color: var(--about-muted); font-size: 15px; line-height: 1.9; }
+body.site-baseball .baseball-limits li { padding-left: 4px; }
+body.site-baseball .baseball-gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; align-items: stretch; }
+body.site-baseball .baseball-gallery figure { min-width: 0; overflow: hidden; border: 1px solid var(--baseball-line); border-radius: 15px; background: #fff; }
+body.site-baseball .baseball-gallery figure > a { display: flex; justify-content: center; align-items: center; height: 350px; padding: 12px; border-bottom: 1px solid var(--baseball-line); background: #edeFE8; }
+body.site-baseball .baseball-gallery img { width: 100%; height: 100%; object-fit: contain; border-radius: 6px; }
+body.site-baseball .baseball-gallery figcaption { padding: 24px 26px 27px; }
+body.site-baseball .baseball-gallery h3 { font-size: 21px; }
+body.site-baseball .baseball-gallery p { margin-top: 10px; color: var(--about-muted); font-size: 15px; line-height: 1.9; }
+body.site-baseball .baseball-outro { display: flex; align-items: center; justify-content: space-between; gap: 35px; margin-top: 52px; padding: 34px; border-radius: 16px; background: var(--baseball-deep); color: #f5f8ef; }
+body.site-baseball .baseball-outro > div { min-width: 0; }
+body.site-baseball .baseball-outro .eyebrow { color: #c3d3af; font-size: 13px; }
+body.site-baseball .baseball-outro h2 { margin-top: 8px; font-size: 27px; }
+body.site-baseball .baseball-outro p:not(.eyebrow) { margin-top: 12px; font-size: 15px; color: #d0daca; }
+body.site-baseball .baseball-outro .baseball-actions { flex-shrink: 0; margin-top: 0; flex-direction: column; align-items: stretch; gap: 10px; }
+body.site-baseball .baseball-outro .button-primary { background: #e7efd8; color: #2c3d27; }
+body.site-baseball .baseball-outro .button-primary:hover { background: #f1f7e6; }
+body.site-baseball .baseball-outro .baseball-button-secondary { border-color: #91a17f; color: #f5f8ef; background: transparent; }
+body.site-baseball .baseball-outro .baseball-button-secondary:hover { border-color: #dce7d0; background: #3b4e33; }
+body.site-baseball .baseball-return { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 20px; padding-top: 27px; }
+body.site-baseball .baseball-return > span { font-size: 14px; color: var(--about-muted); }
+body.site-baseball .baseball-main a:focus-visible { outline: 3px solid #69884e; outline-offset: 5px; }
+body.site-baseball .baseball-hero-shot > a:focus-visible, body.site-baseball .baseball-gallery figure > a:focus-visible { outline-offset: -5px; }
+
+@media (max-width: 1000px) {
+  body.site-baseball .baseball-hero { grid-template-columns: minmax(0, 1fr) 175px; gap: 30px; }
+  body.site-baseball .baseball-hero h1 { font-size: 44px; }
+  body.site-baseball .baseball-hero-note { padding-left: 25px; }
+  body.site-baseball .baseball-hero-note p { font-size: 17px; }
+  body.site-baseball .baseball-facts { grid-template-columns: 1.25fr .75fr 1fr; gap: 20px; }
+  body.site-baseball .baseball-participation { display: table; margin: 7px 0 0; }
+  body.site-baseball .baseball-section-heading { align-items: flex-start; flex-direction: column; gap: 10px; }
+  body.site-baseball .baseball-section-heading > p { max-width: none; }
+  body.site-baseball .baseball-role { grid-template-columns: 180px minmax(0, 1fr); gap: 25px; padding: 28px; }
+  body.site-baseball .baseball-gallery figure > a { height: 290px; }
+  body.site-baseball .baseball-gallery figcaption { padding: 22px; }
+  body.site-baseball .baseball-gallery h3 { font-size: 20px; }
+}
+
+@media (max-width: 700px) {
+  body.site-baseball .baseball-main { padding-bottom: 36px; }
+  body.site-baseball .baseball-breadcrumb { margin-top: 23px; gap: 9px; font-size: 13px; }
+  body.site-baseball .baseball-hero { grid-template-columns: minmax(0, 1fr); gap: 0; padding: 30px 0 27px; }
+  body.site-baseball .baseball-hero h1 { font-size: clamp(30px, 6.6vw, 42px); line-height: 1.5; margin: 13px 0 18px; }
+  body.site-baseball .baseball-lead { font-size: 16px; }
+  body.site-baseball .baseball-hero .eyebrow { font-size: 12px; letter-spacing: .06em; }
+  body.site-baseball .baseball-hero-note { display: none; }
+  body.site-baseball .baseball-actions { gap: 10px; margin-top: 23px; }
+  body.site-baseball .baseball-main .button { padding: 10px 17px; font-size: 14px; }
+  body.site-baseball .baseball-facts { grid-template-columns: minmax(0, 1fr); gap: 0; margin-bottom: 25px; padding: 4px 0; }
+  body.site-baseball .baseball-facts > div { display: grid; grid-template-columns: 76px minmax(0, 1fr); gap: 14px; padding: 17px 0; border-right: 0; border-bottom: 1px solid var(--baseball-line); }
+  body.site-baseball .baseball-facts > div:last-child { border-bottom: 0; }
+  body.site-baseball .baseball-facts dt { margin: 2px 0 0; }
+  body.site-baseball .baseball-facts dd { font-size: 15px; }
+  body.site-baseball .baseball-fact-detail { margin-top: 3px; }
+  body.site-baseball .baseball-participation { display: inline-block; margin: 0 0 0 7px; }
+  body.site-baseball .baseball-hero-shot { border-radius: 13px; }
+  body.site-baseball .baseball-hero-shot > a { padding: 7px; }
+  body.site-baseball .baseball-hero-shot img { border-radius: 7px; }
+  body.site-baseball .baseball-hero-shot figcaption { grid-template-columns: minmax(0, 1fr); gap: 7px; padding: 15px 19px 20px; }
+  body.site-baseball .baseball-hero-shot figcaption > span { font-size: 15px; }
+  body.site-baseball .baseball-section { padding-top: 38px; }
+  body.site-baseball .baseball-section-heading { gap: 9px; margin-bottom: 20px; }
+  body.site-baseball .baseball-section-heading h2 { font-size: 25px; }
+  body.site-baseball .baseball-features { grid-template-columns: minmax(0, 1fr); gap: 13px; }
+  body.site-baseball .baseball-features article { padding: 23px 24px; }
+  body.site-baseball .baseball-feature-tag { margin-bottom: 10px; }
+  body.site-baseball .baseball-features h3 { font-size: 21px; }
+  body.site-baseball .baseball-features p { font-size: 15px; margin-top: 9px; }
+  body.site-baseball .baseball-role { grid-template-columns: minmax(0, 1fr); gap: 16px; margin-top: 22px; padding: 25px; }
+  body.site-baseball .baseball-role h2 { font-size: 25px; }
+  body.site-baseball .baseball-role > div > p:not(.eyebrow) { font-size: 16px; }
+  body.site-baseball .baseball-role .baseball-role-detail { font-size: 15px; }
+  body.site-baseball .baseball-method { grid-template-columns: minmax(0, 1fr); }
+  body.site-baseball .baseball-method li, body.site-baseball .baseball-method li:first-child, body.site-baseball .baseball-method li:last-child { padding: 23px 0; border-right: 0; border-bottom: 1px solid var(--baseball-line); }
+  body.site-baseball .baseball-method li:last-child { border-bottom: 0; }
+  body.site-baseball .baseball-method li > span { margin-bottom: 7px; }
+  body.site-baseball .baseball-stack-wrap { padding: 25px 0; }
+  body.site-baseball .baseball-stack { gap: 7px; }
+  body.site-baseball .baseball-stack li { padding: 4px 9px; }
+  body.site-baseball .baseball-limits { padding: 22px 20px; }
+  body.site-baseball .baseball-limits h3 { font-size: 17px; }
+  body.site-baseball .baseball-limits ul { font-size: 14px; gap: 9px; padding-left: 17px; }
+  body.site-baseball .baseball-gallery { grid-template-columns: minmax(0, 1fr); gap: 20px; }
+  body.site-baseball .baseball-gallery figure > a { height: auto; padding: 9px; }
+  body.site-baseball .baseball-gallery img { width: 100%; height: auto; }
+  body.site-baseball .baseball-gallery figcaption { padding: 22px; }
+  body.site-baseball .baseball-gallery p { font-size: 15px; }
+  body.site-baseball .baseball-outro { flex-direction: column; align-items: stretch; gap: 23px; margin-top: 36px; padding: 27px 25px; }
+  body.site-baseball .baseball-outro h2 { font-size: 25px; }
+  body.site-baseball .baseball-outro .baseball-actions { flex-direction: row; flex-wrap: wrap; }
+  body.site-baseball .baseball-return { padding-top: 24px; gap: 12px; }
+}
+
+@media (max-width: 360px) {
+  body.site-baseball .baseball-hero h1 { font-size: 29px; }
+  body.site-baseball .baseball-facts > div { grid-template-columns: 68px minmax(0, 1fr); gap: 10px; }
+  body.site-baseball .baseball-features article, body.site-baseball .baseball-gallery figcaption { padding: 21px; }
+  body.site-baseball .baseball-role, body.site-baseball .baseball-outro { padding: 23px 21px; }
+  body.site-baseball .baseball-participation { display: table; margin: 6px 0 0; }
+}
