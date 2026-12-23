@@ -31,13 +31,13 @@
   <main id="main-content" class="about-main ordering-main">
     <nav class="ordering-breadcrumb" aria-label="頁面位置"><a href="index.html#projects">About・專案作品</a><span aria-hidden="true">／</span><span>點餐機系統</span></nav>
     <header class="ordering-hero" aria-labelledby="ordering-title">
-      <div><p class="eyebrow" lang="en">REACT / ASP.NET CORE</p><h1 id="ordering-title">點餐機系統</h1><p class="ordering-subtitle">掃一張 QR code，用自己的手機點餐。</p><p class="ordering-lead">顧客在桌邊開啟網頁、輸入桌號，就能瀏覽餐點、調整數量並確認金額。最初是 React 前端專題，後來以 AI 協作補上 C#／ASP.NET Core 後端，讓送出的訂單真正傳到店家。</p><div class="ordering-actions"><a class="button button-primary" href="https://github.com/Da-Xiong-Chen/menu-project-server" target="_blank" rel="noopener noreferrer">查看 C# 版 GitHub</a><a class="button ordering-button-secondary" href="https://github.com/Da-Xiong-Chen/menu-project-client" target="_blank" rel="noopener noreferrer">原始前端 GitHub</a><a class="button ordering-button-secondary" href="https://menu-project-client.vercel.app/" target="_blank" rel="noopener noreferrer">開啟早期線上版</a></div></div>
+      <div><p class="eyebrow" lang="en">REACT / ASP.NET CORE</p><h1 id="ordering-title">點餐機系統</h1><p class="ordering-subtitle">掃一張 QR code，用自己的手機點餐。</p><p class="ordering-lead">顧客在桌邊開啟網頁、輸入桌號，就能瀏覽餐點、調整數量並確認金額。最初是 React 前端專題，後來以 AI 協作補上 C#／ASP.NET Core 後端，讓送出的訂單真正傳到店家。</p><div class="ordering-actions"><a class="button button-primary" href="#screens">看操作畫面</a><a class="button ordering-button-secondary" href="https://github.com/Da-Xiong-Chen/menu-project-server" target="_blank" rel="noopener noreferrer">查看 C# 版 GitHub</a><a class="button ordering-button-secondary" href="https://github.com/Da-Xiong-Chen/menu-project-client" target="_blank" rel="noopener noreferrer">原始前端 GitHub</a></div></div>
       <aside class="ordering-note"><p>從入座，<br>到確認這一餐。</p><span>專題實作 · 手機網頁點餐</span></aside>
     </header>
 
     <dl class="ordering-facts" aria-label="專案設定"><div><dt>使用方式</dt><dd>手機瀏覽器，不需安裝 App</dd></div><div><dt>餐點品項</dt><dd>46 項鍋物、配餐與其他餐點</dd></div><div><dt>付款方式</dt><dd>確認訂單後至櫃台結帳</dd></div></dl>
 
-    <section class="ordering-section" aria-labelledby="screens-title">
+    <section class="ordering-section" id="screens" aria-labelledby="screens-title">
       <div class="ordering-section-heading"><div><p class="eyebrow" lang="en">THE EXPERIENCE</p><h2 id="screens-title">三個步驟，完成點餐。</h2></div><p>手機版實際操作畫面，點擊可查看原圖。</p></div>
       <ol class="ordering-shots">
         <li><a href="../images/project/ordering/table.png" target="_blank" rel="noopener noreferrer" aria-label="放大輸入桌號畫面，在新分頁開啟原圖"><img src="../images/project/ordering/table.png" alt="手機版入口畫面：輸入桌號的欄位與點餐去按鈕" width="390" height="844" fetchpriority="high" decoding="async"></a><h3>輸入桌號</h3><p>桌號會跟著帶到菜單、點餐與確認頁。</p></li>
@@ -53,7 +53,7 @@
 
     <section class="ordering-section" aria-labelledby="build-title"><div class="ordering-section-heading"><div><p class="eyebrow" lang="en">HOW IT WORKS</p><h2 id="build-title">畫面背後的做法。</h2></div></div><div class="ordering-designs"><article><h3>集中管理購物車</h3><p>用 Context 與 useReducer 處理增減、移除與送出，讓菜單、餐點列表和總金額共用同一份狀態。</p></article><article><h3>金額以後端為準</h3><p>前端只送桌號、餐點編號與數量；價格、折扣與數量限制都由 C# 後端檢查，避免金額被竄改。</p></article><article><h3>訂單完整保存</h3><p>訂單與明細放在同一個 SQLite 交易寫入；店家頁需要管理碼才能查看與更新狀態。</p></article></div><ul class="ordering-stack" aria-label="使用技術"><li>React 18</li><li>React Router</li><li>Context／useReducer</li><li>C#</li><li>ASP.NET Core Minimal API</li><li>SQLite</li></ul></section>
 
-    <aside class="ordering-limits" aria-labelledby="limits-title"><h2 id="limits-title">目前的展示範圍</h2><p>這是專題展示，並非營運中的餐廳服務。含 C# 後端的版本目前在本機執行，上方畫面即為該版本；線上網址是較早的純前端版，部分功能與畫面不同。系統沒有線上付款。</p></aside>
+    <aside class="ordering-limits" aria-labelledby="limits-title"><h2 id="limits-title">目前的展示範圍</h2><p>這是專題展示，並非營運中的餐廳服務。系統在本機執行，這裡以實際操作畫面展示，沒有提供線上試用，也沒有線上付款。</p></aside>
     <div class="ordering-end"><a class="button button-primary" href="https://drive.google.com/file/d/1vrobsQlYx69NdjPIJZSM-QeEVGlV9d1D/view?usp=drive_link" target="_blank" rel="noopener noreferrer">閱讀專題介紹 PDF</a><a class="text-link" href="index.html#projects">返回 About 專案作品</a></div>
   </main>
   <footer class="about-footer"><div><span lang="en">HSIN-AN CHEN</span><p>持續學習，也持續探索。</p></div><a class="text-link" href="../contact/index.html">聯絡我</a></footer>
