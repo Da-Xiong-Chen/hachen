@@ -1,0 +1,20 @@
+/* 青光眼與程式交易詳情頁：沿用 ordering-system.css 的版面，只換配色與補上少數元件。 */
+body.site-glaucoma { --ordering-accent: #3f6137; --ordering-soft: #e9eee2; --ordering-line: #d3dcc8; --detail-border: #b9c9ab; }
+body.site-trading { --ordering-accent: #35587a; --ordering-soft: #e6ebf1; --ordering-line: #d0d9e3; --detail-border: #afc0d1; }
+body.site-glaucoma .ordering-main .ordering-button-secondary,
+body.site-trading .ordering-main .ordering-button-secondary { border-color: var(--detail-border); }
+body.site-glaucoma .ordering-limits,
+body.site-trading .ordering-limits { border-left-color: var(--ordering-accent); }
+body.site-glaucoma .ordering-limits a { text-decoration: underline; text-underline-offset: 3px; }
+body.site-glaucoma .ordering-main a:focus-visible,
+body.site-trading .ordering-main a:focus-visible { outline-color: var(--ordering-accent); }
+.ordering-section .ordering-staff + .ordering-staff { margin-top: 24px; }
+.ordering-section .detail-narrow a,
+.ordering-section .detail-narrow figcaption { max-width: 640px; }
+.detail-metrics { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; margin: 0; }
+.detail-metrics > div { min-width: 0; padding: 18px 20px; border: 1px solid var(--about-line); border-radius: 12px; background: #fff; }
+.detail-metrics dt { color: var(--about-muted); font-size: 14px; }
+.detail-metrics dd { margin: 4px 0 0; color: var(--ordering-accent); font-size: 25px; font-weight: 700; line-height: 1.5; }
+body.site-trading .detail-text { margin: 20px 0 24px; color: var(--about-muted); font-size: 16px; line-height: 1.9; }
+@media (max-width: 900px) { .detail-metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; } }
+@media (max-width: 700px) { .detail-metrics > div { padding: 14px 15px; } .detail-metrics dd { font-size: 21px; } }
