@@ -18,3 +18,16 @@ body.site-trading .ordering-main a:focus-visible { outline-color: var(--ordering
 body.site-trading .detail-text { margin: 20px 0 24px; color: var(--about-muted); font-size: 16px; line-height: 1.9; }
 @media (max-width: 900px) { .detail-metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; } }
 @media (max-width: 700px) { .detail-metrics > div { padding: 14px 15px; } .detail-metrics dd { font-size: 21px; } }
+.detail-diagram { margin-bottom: 18px !important; }
+.detail-diagram svg { display: block; width: 100%; max-width: 600px; height: auto; margin: 0 auto; }
+.ordering-section .detail-diagram figcaption { max-width: 600px; }
+.detail-diagram path { fill: none; stroke-linecap: round; }
+.detail-diagram .d-bar path { stroke: #7d8fa1; stroke-width: 5; }
+.detail-diagram .d-main path { stroke: var(--ordering-accent); stroke-width: 7; }
+.detail-diagram .d-guide path { stroke: #9fb1c3; stroke-width: 1.5; stroke-dasharray: 5 6; }
+.detail-diagram .d-close { stroke: var(--ordering-accent); stroke-width: 1.5; stroke-dasharray: 5 6; }
+.detail-diagram .d-entry { fill: #b8521f; stroke: #fff; stroke-width: 2; }
+.detail-diagram .d-text { fill: #33404d; font-size: 21px; font-weight: 600; }
+body.site-ordering .detail-two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.detail-two code { font-size: .92em; }
+@media (max-width: 900px) { body.site-ordering .detail-two { grid-template-columns: minmax(0, 1fr); } }
