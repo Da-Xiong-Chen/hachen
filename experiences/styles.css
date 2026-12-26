@@ -54,6 +54,7 @@ body.site-about {
 .project-card-featured .project-media-baseball { background: #e7eced; }
 .project-card-featured .project-media-counseling { background: #eee8f0; }
 .project-card-featured .project-media-ordering { background: #f3eadb; }
+.project-card-featured .project-media-trading { background: #e3e8ee; }
 .project-card-featured .project-copy { justify-content: center; padding: 32px; }
 .project-card-featured .project-copy > p:not(.card-category) { margin-bottom: 28px; }
 .project-media { position: relative; display: flex; align-items: center; justify-content: center; height: 230px; overflow: hidden; padding: 30px 24px 18px; background: #e5eadd; }
